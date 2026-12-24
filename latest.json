@@ -1,9 +1,9 @@
 {
   "product": "SeoulDocumentRegister",
-  "version": "2.12.5",
-  "filename": "SeoulDocumentRegister-2.12.5.exe",
-  "size": 52874841,
-  "sha256": "bfa3aad51b41592d967d007c6a724ded5bc3d4d50cf06ed18c0d2434d4464a22",
+  "version": "2.12.6",
+  "filename": "SeoulDocumentRegister-2.12.6.exe",
+  "size": 52876053,
+  "sha256": "4bc893f05baa38688af2df13b4dfe86ebf246fe2f66a3e4b39b936715396e75d",
   "components": {
     "spacing_model": {
       "filename": "SpacingModel-0.20.0.zip",
@@ -17,6 +17,6 @@
       "runtime_id": "3730ba5436bea8041e2faa076a3589bd809b3d4a8065071e0942e47ff1102df3"
     }
   },
-  "signature": "SDTcv4LoN8vxeG5CsbPErtbULCmRsyY0/LfzzrJS/IOZLQAb7xwbRws5CKtV2TMuvSy5UV9TkGza3Brjx9czBA==",
-  "download_base": "https://github.com/raphlow23/seoul-document-register-updates/releases/download/v2.12.5"
+  "signature": "6HqbjX+GiW4ikGYT0OlwLtKBcVGOP2IU+rTXtE9pETkq9+bfh5gk57mE1HRSh5R5Y2N0Mq0dP7dO/rUrlcWJAA==",
+  "download_base": "https://github.com/raphlow23/seoul-document-register-updates/releases/download/v2.12.6"
 }
